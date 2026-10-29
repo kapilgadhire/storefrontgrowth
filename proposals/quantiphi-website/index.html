@@ -197,6 +197,11 @@
     .price-line strong { display:block; font-family:"Manrope",sans-serif; font-size:1.08rem; letter-spacing:-0.02em; margin-bottom:6px; }
     .price-line p { margin:0; font-size:0.92rem; }
     .price-line-amt { font:800 1.35rem "Manrope",sans-serif; letter-spacing:-0.03em; white-space:nowrap; font-variant-numeric:tabular-nums; }
+    .price-was { font-size:0.85rem; color:var(--muted); text-decoration:line-through; margin-bottom:8px; }
+    .price-discount .price-line-amt { color:var(--green-dark); }
+    .price-discount p { margin:4px 0 0; }
+    .price-total { background:rgba(219,234,139,0.35); }
+    .price-total .price-line-amt { font-size:1.6rem; }
     .caps { display:flex; flex-wrap:wrap; gap:8px; list-style:none; margin:12px 0 0; padding:0; }
     .caps li { padding:5px 11px; border:1px solid var(--line); border-radius:999px; background:var(--paper); font-size:0.8rem; font-weight:600; color:var(--green-dark); }
     @media (max-width:680px) { .price-line { grid-template-columns:1fr; gap:10px; } .price-head, .price-line { padding-left:20px; padding-right:20px; } }
@@ -714,7 +719,8 @@
           <div class="price-head">
             <div>
               <span class="tag">Fixed project fee</span>
-              <div class="amt">₹15,00,000</div>
+              <div class="amt">₹14,88,890</div>
+              <div class="price-was">₹15,00,000 before discount</div>
               <div class="price-sub">Covers all eight deliverables in Quantiphi's brief across L1, L2 and L3.</div>
             </div>
           </div>
@@ -734,6 +740,14 @@
               </div>
               <div class="price-line-amt">₹4,00,000</div>
             </div>
+            <div class="price-line price-discount">
+              <div><strong>Discount</strong><p>Applied to the final payment.</p></div>
+              <div class="price-line-amt">− ₹11,110</div>
+            </div>
+            <div class="price-line price-total">
+              <div><strong>Total</strong></div>
+              <div class="price-line-amt">₹14,88,890</div>
+            </div>
           </div>
         </div>
         <div class="pay reveal">
@@ -745,7 +759,7 @@
             <div class="pay-item"><i class="p1"></i><b>₹4,50,000</b><span>30%</span><p>Advance on signing</p><small>Week 0</small></div>
             <div class="pay-item"><i class="p2"></i><b>₹6,00,000</b><span>40%</span><p>L1 and L2 templates approved</p><small>Week 7</small></div>
             <div class="pay-item"><i class="p3"></i><b>₹3,75,000</b><span>25%</span><p>L3 templates approved</p><small>Week 10</small></div>
-            <div class="pay-item"><i class="p4"></i><b>₹75,000</b><span>5%</span><p>Final delivery and handoff</p><small>Week 12</small></div>
+            <div class="pay-item"><i class="p4"></i><b>₹63,890</b><span>5% less discount</span><p>Final delivery and handoff</p><small>Week 12</small></div>
           </div>
         </div>
         <div class="terms reveal">
