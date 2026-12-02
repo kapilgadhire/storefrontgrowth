@@ -1,2 +1,4 @@
 .DS_Store
 .claude/
+design-exports/
+.claude/launch.json
