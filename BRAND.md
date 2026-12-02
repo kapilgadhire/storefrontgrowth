@@ -94,10 +94,11 @@ Every marketing function is a building in one connected isometric town; roads be
 Brick palette for 3D pieces: lime, orange, forest `#3f6045`, sage `#7fa06f`, peach, white `#f7f5ee`, black `#2e302a`, grey `#cdc8bb`, blue `#9fc4cf`.
 
 ### Type
-- **Display:** Bricolage Grotesque 800, letter-spacing -0.045em, line-height ~0.96–1.0.
-- **Body:** DM Sans.
-- **Labels / eyebrows:** JetBrains Mono 600, 0.7rem, uppercase, letter-spacing .12em, colour sage.
-- Google Fonts link: `https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=DM+Sans:opsz,wght@9..40,400..700&family=JetBrains+Mono:wght@400;600&display=swap`
+- **Display:** Archivo, wide cut (`font-stretch:112%`), weight 800, letter-spacing -0.03em, line-height ~0.96–1.0. Chunky and blocky to match the bricks.
+- **Body:** Albert Sans 400–700.
+- **Labels / eyebrows:** Azeret Mono 600, 0.7rem, uppercase, letter-spacing .12em, colour sage.
+- Google Fonts link: `https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,500..900&family=Albert+Sans:wght@400;500;600;700&family=Azeret+Mono:wght@400;500;600&display=swap`
+- Do not use Bricolage Grotesque, DM Sans, Inter, Space Grotesk or JetBrains Mono on the new design; they are the defaults most AI-built sites use.
 
 ### Shape and motion
 - Radii 22–34px on cards and bands; buttons 14px radius with a solid 5px "brick" drop shadow (`box-shadow:0 5px 0 #000`) that presses down on hover/active.
